@@ -1,82 +1,38 @@
-const taskForm = document.getElementById('add-task-form');
-const taskInput = document.getElementById('task-input');
-const taskList = document.getElementById('task-list');
-const completedCountEl = document.getElementById('completed-count');
+const inputBox = document.getElementById("input-box");
+const listContainer = document.getElementById("list-container");
 
-function render () {
-    taskList.innerHTML = '';
-
-    tasks.forEach(task => {
-        const li = document.createElement('li');
-        li.className = `task-item ${task.completed ? 'completed' : ''}`;
-        li.setAttribute('data-id', task.id);
-
-        const leftDiv = document.createElement('div');
-        leftDiv.className = 'task-left';
-
-        const toggleBtn = document.createElement('button');
-        toggleBtn.type = 'button';
-        toggleBtn.className = 'toggle-btn';
-        toggleBtn.setAttribute('aria-label', task.completed ? 'Mark incomplete' : 'Mark complete');
-        toggleBtn.addEventListener('click', () => toggleTask(task.id));
-
-        const span = document.createElement('span');
-        span.className = 'task-text';
-        span.textContent = task.text;
-        span.addEventListener('click', () => toggleTask(task.id));
-
-        leftDiv.appendChild(toggleBtn);
-        leftDiv.appendChild(span);
-
-        const deleteBtn = document.createElement('button');
-        deleteBtn.type = 'button';
-        deleteBtn.className = 'delete-btn';
-        deleteBtn.setAttribute('aria-label', `Delete task: ${task.text}`);
-        deleteBtn.addEventListener('click', () => deleteTask(task.id));
-
-        li.appendChild(leftDiv);
-        li.appendChild(deleteBtn);
-
-        taskList.appendChild(li);
-    });
-
-    const count = tasks.filter(t => t.completed).length;
-    completedCountEl.textContent = count;
+function addTask(){
+    if(inputBox.value === ''){
+        alert("You must write something");
+    }
+    else{
+        let li = document.createElement("li");
+        li.innerHTML = inputBox.value;
+        listContainer.appendChild(li);
+        let span = document.createElement("span");
+        span.innerHTML = "\u00d7";
+        li.appendChild(span);
+    }
+    inputBox.value = "";
+    saveData()
 }
 
-function handleAddTask (event) {
-    event.preventDefault();
+listContainer.addEventListener("click",function(e){
+    if(e.target.tagName === "LI"){
+        e.target.classList.toggle("checked");
+        saveData()
+    }
+    else if(e.target.tagName === "SPAN"){
+        e.target.parentElement.remove();
+        saveData()
+    }
+}, false);
 
-    const text = taskInput.value.trim();
-    if (!text) return;
-    
-    const newTask = {
-        id: Date.now(),
-        text: text,
-        completed: false
-    };
-
-    tasks.push(newTask);
-    taskInput.value = '';
-    taskInput.focus();
-    render();
+function saveData(){
+    localStorage.setItem("data", listContainer.innerHTML);
 }
 
-function toggleTask (id) {
-    tasks = tasks.map(task => {
-        if (task.id === id) {
-            return { ...task, completed: !task.completed };
-        }
-        return task;
-    });
-    render();
+function showTask(){
+    listContainer.innerHTML = localStorage.getItem("data");
 }
-
-function deleteTask (id) {
-    tasks = tasks.filter(task => task.id !== id);
-    render();
-}
-
-taskForm.addEventListener('submit', handleAddTask);
-
-document.addEventListener('DOMContentLoaded', render);
+showTask()
