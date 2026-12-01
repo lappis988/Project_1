@@ -10,15 +10,23 @@
     <div class="container">
         <div class="todo-app">
             <h2>To Do List</h2>
-            <div class="row">
-                <input type="text" id="input-box" placeholder="Write task here">
-                <button onclick="addTask()">Add</button> 
+            <div class="columns">
+                <div class="column">
+                    <h3>Add task</h3>
+                    <div class="row">
+                        <input type="text" id="input-box" placeholder="Write task here">
+                        <button onclick="addTask()">Add</button> 
+                    </div>
+                </div>
+                <div class="column">
+                    <h3>Task list</h3>
+                    <ul id="list-container">
+                        <!--<li class="checked">Task 1</li>
+                        <li>Task 2</li>
+                        <li>Task 3</li> -->
+                    </ul>
+                </div>
             </div>
-            <ul id="list-container">
-                <!--<li class="checked">Task 1</li>
-                <li>Task 2</li>
-                <li>Task 3</li> -->
-            </ul>
         </div>
     </div>
 <script src="script.js"></script>

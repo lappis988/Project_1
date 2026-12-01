@@ -7,14 +7,15 @@
 
 .container {
     width: 100%;
-    min-width: 100vh;
-    background: linear-gradient(135deg, #153677, #4e085f);
+    min-height: 100vh;
+    background: url(img/bg.PNG);
+    background-size: cover;
     padding: 10px;
 }
 
 .todo-app {
     width: 100%;
-    max-width: 540px;
+    max-width: 820px;
     background: #fff;
     margin: 100px auto 20px;
     padding: 40px 30px 70px;
@@ -25,7 +26,30 @@
     color: #002765;
     display: flex;
     align-items: center;
+    justify-content: center;
     margin-bottom: 20px;
+}
+
+.columns{
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.columns > .row, .columns > #list-container {
+    flex: 1;
+    min-width: 0;
+}
+
+.column {
+    flex: 1;
+    min-width: 0;
+}
+
+.column h3 {
+    color: #002765;
+    margin-bottom: 12px;
+    text-align: center;
 }
 
 .row {
@@ -51,7 +75,7 @@ button {
     border: none;
     outline: none;
     padding: 16px 50px;
-    background: #ff5945;
+    background: #27781e;
     color: #fff;
     font-size: 16px;
     cursor: pointer;
@@ -60,7 +84,7 @@ button {
 
 ul li {
     list-style: none;
-    font-size: 17px;
+    font-size: 16px;
     padding: 12px 8px 12px 50px;
     user-select: none;
     cursor: pointer;
