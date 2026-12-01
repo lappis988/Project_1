@@ -23,7 +23,7 @@ To do list app
 
 - **Published application:** [Github Pages URL](https://lappis988.github.io/Project_1/)
 - **GitHub repository:** [epository URL](https://github.com/lappis988/Project_1)
-- **Project video presentation:** [Video URL]()
+- **Project video presentation:** [Video URL](https://video.laurea.fi/media/Project+1-Video/0_w042y1j9)
 
 ## About the application
 
