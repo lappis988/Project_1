@@ -21,7 +21,7 @@ To do list app
 
 ## Web links
 
-- **Published application:** [Github Pages UL](https://lappis988.github.io/Project_1/)
+- **Published application:** [Github Pages URL](https://lappis988.github.io/Project_1/)
 - **GitHub repository:** [epository URL](https://github.com/lappis988/Project_1)
 - **Project video presentation:** [Video URL]()
 
