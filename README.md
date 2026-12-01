@@ -1,44 +1,37 @@
-# Project name
+# To Do List
 
-**Author(s):** Iida Lappalainen
+**Author:** Iida Lappalainen
 
 ## Project plan
 
 ### Project idea
 
-Briefly describe what your application does and who it is intended for.
+To do list app
 
 ### Planned features
 
-List at least three features you plan to include in your application:
-
-- Feature 1
-- Feature 2
-- Feature 3
+- Adding task
+- Task list
+- Delete button and on click checked effect.
+- LocalStorage
 
 ### Wireframe / sketch
-
-Add an image of your hand-drawn or digitally created application wireframe here. The wireframe should show the main view and the most important elements of your application.
-
-Example:
 
 ![Wireframe](img/wireframe.PNG)
 
 ## Web links
 
-- **Published application:** [Add your GitHub Pages URL here](https://yourusername.github.io/your-repository/)
-- **GitHub repository:** [Add your repository URL here](https://github.com/yourusername/your-repository)
-- **Project video presentation:** [Add your video URL here](https://example.com/)
+- **Published application:** [Github Pages UL](https://lappis988.github.io/Project_1/)
+- **GitHub repository:** [epository URL](https://github.com/lappis988/Project_1)
+- **Project video presentation:** [Video URL]()
 
 ## About the application
 
 **[Project name]** is a web application that ...
 
-Briefly describe the purpose of your application and its main features.
+It's a simple to do list app that allows you to add tasks to the task list, remove them, check them and it saves the data to the browser so the data doesn't get lost.
 
 ## Technologies
-
-Describe the technologies you used and their role in your project.
 
 - HTML – page structure
 - CSS – styling and layout
@@ -47,12 +40,10 @@ Describe the technologies you used and their role in your project.
 
 ## How to use the application
 
-Write short instructions for using the application.
-
 1. Open the published application using the link above.
 2. Fill in the form fields.
 3. Add, edit, remove or mark items as completed.
-4. Refresh the page and check whether data remains available in the browser, if you used localStorage.
+4. Refresh the page and check whether data remains available in the browser.
 
 ## Running the application locally
 
@@ -62,52 +53,36 @@ Write short instructions for using the application.
 
 ## Screenshots
 
-Add at least one screenshot of your working application.
 
-Example:
-
-![Screenshot of the application](img/screenshot.png)
+![Screenshot of the application](img/Screenshot.png)
 
 ## Known issues / limitations
 
-Describe any known bugs, missing features or other limitations.
+No known issues.
 
-If there are no known issues, write: **No known issues.**
-
-## Division of work
-
-*Complete this section only if you worked in a pair.*
-
-Describe how the work was divided and how the collaboration went.
-
-- Author 1: ...
-- Author 2: ...
 
 ## Self-assessment and learning reflection
 
 Reflect on your work and learning process.
 
 - What did I succeed in?
+  - I think the app works and looks cute so I'm happy about that.
 - What was challenging?
+  - I didn't remember the simple stupid rule so I had some troubles doing what I wanted to do.
 - What would I improve if I had more time?
+  - scaling on mobile app so the task list goes below the input field.
 - What did I learn about HTML, CSS, JavaScript and DOM scripting?
+  - JavaScript and DOM scripting was new to me.
 - What remained unclear or what would I like to learn more about?
-- My self-assessed project grade: **xx/10 points**
+  - I'm not sure.
+- My self-assessed project grade: **9/10 points**
 
 ## Sources and acknowledgements
 
-List all sources, tutorials, images and code examples used in your project.
-
-If you used ChatGPT, GitHub Copilot or another AI tool, mention it here and briefly explain how it supported your work.
-
-- [Source or tutorial name](https://example.com/)
-- [Image source](https://example.com/)
-- AI tool used: ...
-  - How the tool was used: ...
+- [Tutorial to create the base of the app](https://www.youtube.com/watch?v=G0jO8kUrg-I)
+- AI tool used: Google Gemini
+  - How the tool was used: I asked how to flex the bg to cover whole page. And I also asked how to get "Add task" and "Task list" headers to align the rows below.
 
 ## License
 
-This project is licensed under the MIT License.
-
-More information about adding a license to a GitHub repository:  
-https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository
+No license used in this project.
